@@ -1,4 +1,4 @@
-# Elevate Labs DevOps Internship - Task 2: Jenkins CI/CD Pipeline
+# Elevate Labs - Task 2: Jenkins CI/CD Pipeline
 
 Automated CI/CD pipeline built with **Jenkins**, **Docker**, and **AWS EC2 (Ubuntu)** that builds, tests, and deploys a containerized Node.js application whenever changes are pushed to `main`.
 
